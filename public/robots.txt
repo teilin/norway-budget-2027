@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://norway-2027.devgeek.io/sitemap.xml

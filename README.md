@@ -34,6 +34,19 @@ shown with a 🧮 and display their formula when clicked.
 speech bubbles is invented satire and is tagged "SATIRE" on the page. Real quotes appear only in quote
 boxes with a source.
 
+## SEO
+
+- `make build` pre-renders the whole page into `dist/index.html` (`src/entry-server.tsx` +
+  `scripts/prerender.mjs`), so search engines and link previews see all content without JavaScript.
+  It also injects JSON-LD (`Article`) that lists every source in `sources.json`.
+- Title, description, canonical URL, Open Graph and Twitter tags are in `index.html`.
+- `public/robots.txt` and `public/sitemap.xml` point crawlers to the site.
+- `public/og-image.png` is the 1200×630 share image. Regenerate it with `make og-image` when the
+  headline numbers or the mascot change.
+
+The site URL `https://norway-2027.devgeek.io/` is hard-coded in `index.html`, `public/robots.txt`,
+`public/sitemap.xml` and `scripts/prerender.mjs`.
+
 ## Hosting (GitHub Pages)
 
 The site is deployed by `.github/workflows/deploy.yml` on every push to `main`, and is served at

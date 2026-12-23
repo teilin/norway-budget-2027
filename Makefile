@@ -1,4 +1,4 @@
-.PHONY: help install dev build preview data data-download clean
+.PHONY: help install dev build preview data data-download og-image clean
 
 GULBOK_URL := https://www.regjeringen.no/contentassets/43fd6566af3a4791ba826821d71468a1/2027_gulbok_datagrunnlag.xlsx
 NBFIG_URL  := https://www.regjeringen.no/contentassets/fdb5389765e64c1b9d09eeec9d9bffc4/kap_3_nb_2027.xlsx
@@ -29,5 +29,8 @@ data-download: ## Download the official spreadsheets again
 data: ## Regenerate public/data/{lineitems,history,future}.json from data-raw/ (needs uv)
 	uv run --with openpyxl python scripts/extract.py
 
+og-image: build ## Regenerate public/og-image.png (social preview, needs Chromium)
+	node scripts/og-image.mjs
+
 clean: ## Remove build output and dependencies
-	rm -rf dist node_modules
+	rm -rf dist dist-ssr node_modules

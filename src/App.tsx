@@ -1,4 +1,5 @@
 import { DataProvider } from './data'
+import type { Data } from './types'
 import { Hero } from './sections/Hero'
 import { OverUnder } from './sections/OverUnder'
 import { Income, Spending } from './sections/Breakdown'
@@ -21,9 +22,9 @@ const NAV = [
   ['kilder', 'Kilder'],
 ]
 
-export default function App() {
+export default function App({ data }: { data: Data }) {
   return (
-    <DataProvider>
+    <DataProvider data={data}>
       <nav className="topnav">
         <a href="#" className="brand">🪙 Budsjettboka 2027</a>
         <div className="navlinks">

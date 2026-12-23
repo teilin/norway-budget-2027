@@ -1,28 +1,23 @@
-import { createContext, useContext, useEffect, useState, type ReactNode } from 'react'
+import { createContext, useContext, type ReactNode } from 'react'
 import type { Data } from './types'
 
-const FILES = ['sources', 'overview', 'history', 'future', 'lineitems', 'agreement', 'verdict'] as const
+export const DATA_FILES = ['sources', 'overview', 'history', 'future', 'lineitems', 'agreement', 'verdict'] as const
 
 const Ctx = createContext<Data | null>(null)
 
-/** Loads every static JSON file in public/data once and provides it to the app. */
-export function DataProvider({ children }: { children: ReactNode }) {
-  const [data, setData] = useState<Data | null>(null)
-  const [error, setError] = useState<string | null>(null)
-  useEffect(() => {
-    Promise.all(
-      FILES.map((f) =>
-        fetch(`${import.meta.env.BASE_URL}data/${f}.json`).then((r) => {
-          if (!r.ok) throw new Error(`${f}.json: ${r.status}`)
-          return r.json()
-        }),
-      ),
-    )
-      .then((all) => setData(Object.fromEntries(FILES.map((f, i) => [f, all[i]])) as Data))
-      .catch((e) => setError(String(e)))
-  }, [])
-  if (error) return <div className="loading">Klarte ikke å laste data: {error}</div>
-  if (!data) return <div className="loading">Onkel Støre teller oljekroner … 🪙</div>
+/** Fetches every static JSON file in public/data (used in the browser). */
+export async function loadData(): Promise<Data> {
+  const all = await Promise.all(
+    DATA_FILES.map(async (f) => {
+      const r = await fetch(`${import.meta.env.BASE_URL}data/${f}.json`)
+      if (!r.ok) throw new Error(`${f}.json: ${r.status}`)
+      return r.json()
+    }),
+  )
+  return Object.fromEntries(DATA_FILES.map((f, i) => [f, all[i]])) as Data
+}
+
+export function DataProvider({ data, children }: { data: Data; children: ReactNode }) {
   return <Ctx.Provider value={data}>{children}</Ctx.Provider>
 }
 
