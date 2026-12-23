@@ -1,0 +1,93 @@
+{
+  "iu2027": {
+    "title": "Statsbudsjettet 2027: Statens inntekter og utgifter",
+    "publisher": "Finansdepartementet (regjeringen.no)",
+    "date": "2026-10-07",
+    "url": "https://www.regjeringen.no/no/statsbudsjett/2027/statsbudsjettet-2027-statens-inntekter-og-utgifter/id3173250/",
+    "kind": "primær"
+  },
+  "iu2026": {
+    "title": "Statsbudsjettet 2026: Statens inntekter og utgifter",
+    "publisher": "Finansdepartementet (regjeringen.no)",
+    "date": "2025-10-15",
+    "url": "https://www.regjeringen.no/no/statsbudsjett/2026/statsbudsjettet-2026-statens-inntekter-og-utgifter/id3123348/",
+    "kind": "primær"
+  },
+  "nokkeltall": {
+    "title": "Nøkkeltall i nasjonalbudsjettet 2027 (pressemelding)",
+    "publisher": "Finansdepartementet (regjeringen.no)",
+    "date": "2026-10-07",
+    "url": "https://www.regjeringen.no/no/aktuelt/nokkeltall-i-nasjonalbudsjettet-2027/id3174610/",
+    "kind": "primær"
+  },
+  "pm": {
+    "title": "Et budsjett som trygger Norge i en utrygg tid (pressemelding)",
+    "publisher": "Finansdepartementet (regjeringen.no)",
+    "date": "2026-10-07",
+    "url": "https://www.regjeringen.no/no/aktuelt/et-budsjett-som-trygger-norge-i-en-utrygg-tid/id3174614/",
+    "kind": "primær"
+  },
+  "nb2027": {
+    "title": "Meld. St. 1 (2026–2027) Nasjonalbudsjettet 2027 (PDF), kapittel 3 Budsjettpolitikken, s. 31–44",
+    "publisher": "Finansdepartementet (regjeringen.no)",
+    "date": "2026-10-07",
+    "url": "https://www.regjeringen.no/contentassets/32e980a96c9c41ea95d413a12b5fc942/no/pdfs/stm202620270001000dddpdfs.pdf",
+    "kind": "primær"
+  },
+  "nbfig": {
+    "title": "Nasjonalbudsjettet 2027: Tallene bak figurene, kapittel 3 (Excel)",
+    "publisher": "Finansdepartementet (regjeringen.no)",
+    "date": "2026-10-07",
+    "url": "https://www.regjeringen.no/no/statsbudsjett/2027/nasjonalbudsjettet-2027-tallene-bak-figurene/id3173281/",
+    "kind": "primær"
+  },
+  "gulbok": {
+    "title": "Statsbudsjettet 2027: Tallgrunnlag (Gul bok), alle kapitler og poster (Excel)",
+    "publisher": "Finansdepartementet (regjeringen.no)",
+    "date": "2026-10-07",
+    "url": "https://www.regjeringen.no/no/statsbudsjett/2027/statsbudsjettet-2027-tallgrunnlag-gul-bok/id3173280/",
+    "kind": "primær"
+  },
+  "ssb07459": {
+    "title": "Tabell 07459: Befolkning 1. januar 2026, hele landet",
+    "publisher": "Statistisk sentralbyrå (SSB)",
+    "date": "2026-02-25",
+    "url": "https://www.ssb.no/statbank/table/07459/",
+    "kind": "primær"
+  },
+  "apAvtale": {
+    "title": "Budsjettavtale om statsbudsjettet for 2027 (Ap, Sp, SV, Rødt, MDG), talltabell oppdatert 15.12.2026 (PDF)",
+    "publisher": "Arbeiderpartiet",
+    "date": "2026-12-15",
+    "url": "https://www.arbeiderpartiet.no/aktuelt/enighet-om-budsjett/",
+    "kind": "primær"
+  },
+  "apEnighet": {
+    "title": "Flertall for statsbudsjett for 2027",
+    "publisher": "Arbeiderpartiet",
+    "date": "2026-12-07",
+    "url": "https://www.arbeiderpartiet.no/aktuelt/enighet-om-budsjett/",
+    "kind": "primær"
+  },
+  "apTrygghet": {
+    "title": "Trygghet for økonomien – gjennom ansvarlig økonomisk styring",
+    "publisher": "Arbeiderpartiet",
+    "date": null,
+    "url": "https://www.arbeiderpartiet.no/aktuelt/trygghet-for-okonomien/",
+    "kind": "primær"
+  },
+  "nrkEnige": {
+    "title": "Enige om statsbudsjettet for 2027",
+    "publisher": "NRK",
+    "date": "2026-12-07",
+    "url": "https://www.nrk.no/artikkel/enige-om-statsbudsjettet-for-2027-1535095",
+    "kind": "presse"
+  },
+  "nrk18": {
+    "title": "Slik fikk de budsjettet i havn: Kostet 18 milliarder kroner",
+    "publisher": "NRK",
+    "date": "2026-12-09",
+    "url": "https://www.nrk.no/artikkel/slik-fikk-de-budsjettet-i-havn-kostet-18-milliarder-kroner-1535422",
+    "kind": "presse"
+  }
+}

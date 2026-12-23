@@ -1,0 +1,33 @@
+# Onkel Oljes store budsjettbok 2027
+
+A cartoon-style static site (Vite + React + TypeScript) that explains Norway's state budget for 2027:
+income, spending, the oil fund, the December budget agreement, and whether it deserves the motto
+"Trygg økonomisk styring". Every number links to its source.
+
+## Run it
+
+    make install   # npm install
+    make dev       # http://localhost:5173
+    make build     # static site in dist/ (works from any folder or static host)
+    make preview   # serve dist/ on http://localhost:4173
+
+## Data
+
+All data is static JSON in `public/data/`:
+
+| File | Content | How it is made |
+|---|---|---|
+| `sources.json` | Every source (title, publisher, date, URL) | by hand |
+| `overview.json` | Headline numbers, Table 1 for 2027 and 2026 | copied from regjeringen.no |
+| `agreement.json` | Budget agreement Ap/Sp/SV/R/MDG | from the agreement PDF and NRK |
+| `verdict.json` | Fact checks, quotes and the clearly marked opinion | by hand, from sources |
+| `history.json`, `future.json` | Nasjonalbudsjettet 2027, figure data | `make data` |
+| `lineitems.json` | All 1 595 Gul bok posts | `make data` |
+
+`make data-download` fetches the official Excel files again, and `make data` regenerates the
+generated JSON (needs `uv`).
+
+Every fact in the JSON carries a `source` id from `sources.json`. Numbers we calculated ourselves are
+shown with a 🧮 and display their formula when clicked.
+
+"Onkel Olje" is an original cartoon troll, not based on any existing character.

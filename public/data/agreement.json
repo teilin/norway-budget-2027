@@ -1,0 +1,30 @@
+{
+  "_note": "Beløp i millioner kroner (mill. kr) fra avtaledokumentets talltabell, oppdatert 15.12.2026.",
+  "parties": ["Ap", "Sp", "SV", "Rødt", "MDG"],
+  "agreedDate": "2026-12-07",
+  "totals": {
+    "source": "apAvtale",
+    "totalSize": { "value": 18054, "label": "Samlet størrelse på forliket" },
+    "sb2027": { "value": 10854.4, "label": "Endringer i 2027-budsjettet" },
+    "nysaldering2026": { "value": 7200, "label": "Penger hentet fra nysalderingen av 2026-budsjettet" },
+    "oilSpendingChange": { "value": 7416, "label": "Sum endring oljepengebruk (2027)" },
+    "coverage": { "value": 3438.7, "label": "Inndekninger (kutt/omprioriteringer)" }
+  },
+  "ministryConfirmation": {
+    "source": "nrk18",
+    "quote": "Den samlede størrelsen på avtalen etter budsjettenigheten mellom AP, Sp, SV, Rødt og MDG er om lag 18 milliarder kroner, opp fra 13,4 milliarder kroner fra enigheten uten MDG",
+    "who": "Rådgiver i Finansdepartementet, e-post til NRK"
+  },
+  "highlights": [
+    { "text": "1,9 mrd. kr til billigere kollektivtransport (månedskort til 499 kr)", "source": "apEnighet", "emoji": "🚌" },
+    { "text": "1 925 mill. kr til tannhelsereform for personer over 75 år", "source": "apAvtale", "emoji": "🦷" },
+    { "text": "Barnehageprisen reduseres med 200 kr fra 1. august", "source": "apEnighet", "emoji": "🧒" },
+    { "text": "1,7 mrd. kr mer i frie inntekter til kommunene", "source": "apEnighet", "emoji": "🏘️" },
+    { "text": "1 mrd. kr ekstra til sykehusene", "source": "apEnighet", "emoji": "🏥" },
+    { "text": "Iskanten (nordgrensen for oljeleting) flyttes sørover", "source": "nrkEnige", "emoji": "🧊" }
+  ],
+  "enovaTwist": {
+    "proposalCut": { "value": 3.8, "unit": "mrd. kr", "source": "pm", "text": "Regjeringen foreslo å redusere bevilgningen av nye midler til Klima- og energifondet (Enova) med 3,8 mrd. kr" },
+    "agreementAdd": { "value": 4100, "unit": "mill. kr", "source": "apAvtale", "text": "I nysalderingen for 2026 la avtalen inn 3 000 mill. kr til Enova – tungtransport og 1 100 mill. kr til Enova – blandede og biogene utslipp" }
+  }
+}

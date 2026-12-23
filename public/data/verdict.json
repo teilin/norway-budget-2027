@@ -1,0 +1,100 @@
+{
+  "motto": {
+    "text": "Trygg økonomisk styring",
+    "claims": [
+      {
+        "quote": "Gjennom det finanspolitiske opplegget for 2027 viderefører regjeringen en trygg økonomisk styring.",
+        "who": "Finansdepartementet",
+        "source": "nokkeltall"
+      },
+      {
+        "quote": "Med dette budsjettet fortsetter vi med ansvarlig økonomisk styring. Bruken av fondsmidler er i tråd med handlingsregelen og klart under den forventede realavkastningen på tre prosent",
+        "who": "Finansminister Jens Stoltenberg (Ap)",
+        "source": "pm"
+      },
+      {
+        "quote": "Regjeringen vil sikre trygghet for økonomien – gjennom ansvarlig økonomisk styring.",
+        "who": "Arbeiderpartiet",
+        "source": "apTrygghet"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "handlingsregel",
+      "title": "Følger handlingsregelen?",
+      "rating": "trygg",
+      "finding": "Ja. Fondsbruken er 2,7 % av oljefondet. Handlingsregelen sier at bruken over tid skal følge forventet realavkastning, som anslås til 3 %.",
+      "sources": ["nokkeltall", "nb2027"]
+    },
+    {
+      "id": "klartunder",
+      "title": "«Klart under» 3 %?",
+      "rating": "tja",
+      "finding": "Finansdepartementets egen analyse sier at 2,7 % i normale tider er omtrent det som gir 3 % over tid. 2,7 % er altså selve målet, ikke en buffer under det.",
+      "quote": "I tidligere analyser fra Finansdepartementet er det anslått at en pengebruk på 2,7 pst. av fondet i normale tider gir et fondsuttak som over tid tilsvarer forventet realavkastning på 3 pst.",
+      "quoteWho": "Nasjonalbudsjettet 2027, kap. 3.1",
+      "sources": ["nb2027"]
+    },
+    {
+      "id": "noytral",
+      "title": "Øker pengebruken?",
+      "rating": "trygg",
+      "finding": "Lite. Budsjettindikatoren er 0,0 (2026: 1,1 og 2025: 1,8). Den reelle, underliggende utgiftsveksten er 0,2 % (2026: 2,7 % og 2025: 4,1 %). Av de tre årene i Finansdepartementets tabell er 2027 det strammeste etter begge målene.",
+      "sources": ["nokkeltall"]
+    },
+    {
+      "id": "avhengighet",
+      "title": "Hvor avhengig er staten av oljefondet?",
+      "rating": "utrygg",
+      "finding": "Fondet betaler 26,6 % av statsbudsjettets utgifter, mer enn hver fjerde krone. Andelen var 3 % i 2001. Fondsbruken er 12,6 % av trend-BNP for Fastlands-Norge, mot 1,3 % i 2001.",
+      "quote": "Samtidig har de gjort velferdsstaten mer sårbar for fall i finansmarkedene og svingninger i kronekursen.",
+      "quoteWho": "Nasjonalbudsjettet 2027, kap. 3.1",
+      "sources": ["nb2027", "nbfig"]
+    },
+    {
+      "id": "kroner",
+      "title": "Flere oljekroner hvert år?",
+      "rating": "tja",
+      "finding": "Ja. Fondsbruken øker fra 583,4 til 608,4 mrd. kr i løpende priser, og med 4,9 mrd. målt i faste 2027-kroner. Det er mulig uten å bryte regelen fordi fondet har vokst med om lag 1 100 mrd. kr på ett år. Hvis fondet faller, krymper handlingsrommet tilsvarende.",
+      "sources": ["nokkeltall"]
+    },
+    {
+      "id": "forlik",
+      "title": "Hva gjorde budsjettforliket?",
+      "rating": "utrygg",
+      "finding": "Forliket økte oljepengebruken med 7 416 mill. kr. I tillegg ble 7,2 mrd. kr hentet fra nysalderingen av 2026-budsjettet, så avtalen ble på om lag 18 mrd. kr totalt. En DNB-økonom mener at budsjettet derfor er mer ekspansivt enn tallet for oljepengebruk viser.",
+      "quote": "Isolert sett så betyr disse tallene at det brukes mer penger neste år enn det som det oppgitte tallet for oljepengebruk viser. Og det betyr at budsjettet er enda et hakk mer ekspansivt.",
+      "quoteWho": "Seniorøkonom Kyrre Aamdal, DNB Carnegie, til NRK",
+      "sources": ["apAvtale", "nrk18"]
+    },
+    {
+      "id": "fremtid",
+      "title": "Er det rom for løftene fremover?",
+      "rating": "utrygg",
+      "finding": "Nei, ifølge Finansdepartementet selv. Det er et teknisk beregnet inndekningsbehov på 8 mrd. kr per år i 2028–2030. Mot 2060 vokser finansieringsbehovet til 5,8 % av BNP for Fastlands-Norge.",
+      "quote": "innretningen av finanspolitikken allerede mot slutten av 2020-tallet ikke lenger kan ta utgangspunkt i årlige økninger i finanspolitisk handlingsrom.",
+      "quoteWho": "Nasjonalbudsjettet 2027, kap. 3.3",
+      "sources": ["nb2027", "nbfig"]
+    },
+    {
+      "id": "prosess",
+      "title": "Var prosessen trygg og forutsigbar?",
+      "rating": "utrygg",
+      "finding": "Enigheten kom tre kvarter før finansdebatten, etter forhandlinger natt til mandag på Statsministerens kontor. Høyre-leder Ine Eriksen Søreide leste opp hva Støre selv sa om budsjettkaos på borgerlig side i 2016:",
+      "quote": "Det vi har vært vitne til denne budsjetthøsten, er ikke trygg politisk styring.",
+      "quoteWho": "Jonas Gahr Støre i 2016, sitert av NRK 7.12.2026. Støres svar i 2026: «For det første tar jeg selvkritikk på uttalelsene i 2016. Det ble for lettvint.»",
+      "sources": ["nrkEnige"]
+    }
+  ],
+  "opinion": {
+    "label": "Vår vurdering (dette er en mening, ikke et faktum)",
+    "headline": "Trygg etter regelboka, men regelboka brukes helt ut",
+    "paragraphs": [
+      "Målt med regjeringens egne tall er 2027-budsjettet nøkternt. Det følger handlingsregelen, budsjettindikatoren er null og den reelle utgiftsveksten er nesten null. Det er et reelt skifte fra 2025 og 2026, og det fortjener anerkjennelse.",
+      "«Klart under» tre prosent stemmer likevel ikke helt. Finansdepartementets egen analyse sier at 2,7 % er nivået som over tid tilsvarer 3 %. Det er altså ingen buffer. Samtidig betaler oljefondet en rekordhøy andel av statens utgifter, over en fjerdedel. Og at fondsbruken kan øke med milliarder i kroner uten å bryte regelen, skyldes at fondet har steget kraftig.",
+      "Budsjettforliket la på 7,4 mrd. kr i oljepenger og hentet 7,2 mrd. kr fra 2026-budsjettet. Den sene enigheten lignet på det Støre selv kalte «ikke trygg politisk styring» i 2016. Finansdepartementet skriver dessuten rett ut at finanspolitikken mot slutten av 2020-tallet ikke lenger kan bygge på årlige økninger i handlingsrommet.",
+      "Konklusjon: «Trygg» i betydningen innenfor reglene. Det er mer tvilsomt i betydningen at det bygges marginer for dårligere tider. Mottoet beskriver mer hva regjeringen ønsker å være enn hva budsjettet dokumenterer."
+    ]
+  }
+}

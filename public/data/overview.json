@@ -1,0 +1,81 @@
+{
+  "_note": "Alle beløp i milliarder kroner (mrd. kr) om ikke annet er oppgitt. Tall for 2027 er regjeringens forslag 7.10.2026. Tall for 2026 er regjeringens forslag 15.10.2025 (ikke vedtatt/nysaldert budsjett).",
+  "headline": {
+    "totalIncome": { "value": 2328, "source": "iu2027", "label": "Statens samlede inntekter 2027 (uten lånetransaksjoner)" },
+    "totalSpending": { "value": 2322, "source": "iu2027", "label": "Statens samlede utgifter 2027 (uten lånetransaksjoner)" },
+    "incomeExOil": { "value": 1725.1, "source": "iu2027", "label": "Inntekter utenom petroleum" },
+    "spendingExOil": { "value": 2286.8, "source": "iu2027", "label": "Utgifter utenom petroleum" },
+    "petroleumIncome": { "value": 603, "source": "iu2027", "label": "Statens inntekter fra petroleumsvirksomheten" },
+    "petroleumSpending": { "value": 35, "source": "iu2027", "label": "Statens utgifter til petroleumsvirksomheten" },
+    "petroleumNetCashflow": { "value": 568, "source": "iu2027", "label": "Netto kontantstrøm fra petroleum (går inn i oljefondet)" },
+    "oilCorrectedDeficit": { "value": 561.7, "source": "iu2027", "label": "Oljekorrigert underskudd (dekkes av overføring fra oljefondet)" },
+    "structuralDeficit": { "value": 608.4, "source": "nokkeltall", "label": "Strukturelt oljekorrigert underskudd («bruk av fondsmidler»)" },
+    "ukraineIncluded": { "value": 85, "source": "nokkeltall", "label": "Støtte til Ukraina (Nansen-programmet), inkludert i fondsbruken" },
+    "withdrawalPct": { "value": 2.7, "source": "nokkeltall", "label": "Fondsbruk i prosent av oljefondet (SPU)" },
+    "fundValue": { "value": 22400, "source": "nokkeltall", "label": "Beregningsteknisk anslått verdi av SPU ved inngangen til 2027" },
+    "fundGrowth": { "value": 1100, "source": "nokkeltall", "label": "Økning i fondsverdien fra inngangen til 2026" },
+    "shareOfGdp": { "value": 12.6, "source": "nokkeltall", "label": "Fondsbruk som andel av trend-BNP for Fastlands-Norge (%)" },
+    "budgetIndicator": { "value": 0.0, "source": "nokkeltall", "label": "Budsjettindikator (endring i fondsbruk som andel av trend-BNP)" },
+    "realSpendingGrowth": { "value": 0.2, "source": "nokkeltall", "label": "Reell, underliggende utgiftsvekst 2026–2027 (%)" },
+    "fundShareOfSpending": { "value": 26.6, "source": "nb2027", "label": "Andel av statsbudsjettets utgifter som finansieres av fondsmidler (%)" },
+    "incomeTaxCut": { "value": 6.4, "source": "pm", "label": "Foreslått lettelse i inntektsskatten" },
+    "defenceShareOfGdp": { "value": 3.4, "source": "pm", "label": "Forsvarsutgifter i prosent av BNP 2027" },
+    "population": { "value": 5627400, "source": "ssb07459", "label": "Folketall 1. januar 2026", "unit": "personer" }
+  },
+  "fiscalHistory": {
+    "_source": "nokkeltall",
+    "years": [2025, 2026, 2027],
+    "withdrawalPct": [2.6, 2.7, 2.7],
+    "structuralDeficitFixed2027": [545.7, 603.5, 608.4],
+    "structuralDeficitNominal": [507.4, 583.4, 608.4],
+    "budgetIndicator": [1.8, 1.1, 0.0],
+    "realSpendingGrowth": [4.1, 2.7, 0.2]
+  },
+  "income": {
+    "source2027": "iu2027",
+    "source2026": "iu2026",
+    "groups": [
+      { "id": "arbeidsgiver", "name": "Arbeidsgiveravgift og trygdeavgift", "y2027": 510.3, "y2026": 514.2, "emoji": "👷" },
+      { "id": "inntektsskatt", "name": "Skatt på formue og inntekt", "y2027": 493.2, "y2026": 514.8, "emoji": "🧾" },
+      { "id": "mva", "name": "Merverdiavgift (moms)", "y2027": 444.6, "y2026": 421.0, "emoji": "🛒" },
+      { "id": "tobakk", "name": "Avgifter på tobakk og alkohol", "y2027": 24.8, "y2026": 24.0, "emoji": "🍺" },
+      { "id": "bil", "name": "Avgifter på motorvogner", "y2027": 19.6, "y2026": 18.7, "emoji": "🚗" },
+      { "id": "el", "name": "Elektrisitetsavgift", "y2027": 6.0, "y2026": 4.8, "emoji": "⚡" },
+      { "id": "toll", "name": "Tollinntekter", "y2027": 3.5, "y2026": 3.6, "emoji": "📦" },
+      { "id": "andreavg", "name": "Andre avgifter", "y2027": 58.4, "y2026": 59.3, "emoji": "🧂" },
+      { "id": "renter", "name": "Renter og aksjeutbytte mv.", "y2027": 91.9, "y2026": 83.9, "emoji": "📈" },
+      { "id": "forvaltning", "name": "Inntekter fra statens forvaltningsbedrifter", "y2027": 5.7, "y2026": 5.2, "emoji": "🏢" },
+      { "id": "andreinnt", "name": "Andre inntekter", "y2027": 67.0, "y2026": 62.9, "emoji": "🪙" }
+    ],
+    "total2027": 1725.1,
+    "total2026": 1712.2
+  },
+  "spending": {
+    "source2027": "iu2027",
+    "source2026": "iu2026",
+    "groups": [
+      { "id": "alderspensjon", "name": "Alderspensjon", "parent": "Folketrygden", "y2027": 378.2, "y2026": 352.1, "emoji": "👵" },
+      { "id": "uforetrygd", "name": "Uføretrygd", "parent": "Folketrygden", "y2027": 150.3, "y2026": 140.7, "emoji": "🦽" },
+      { "id": "sykepenger", "name": "Sykepenger", "parent": "Folketrygden", "y2027": 80.6, "y2026": 74.9, "emoji": "🤒" },
+      { "id": "aap", "name": "Arbeidsavklaringspenger", "parent": "Folketrygden", "y2027": 59.8, "y2026": 56.6, "emoji": "📋" },
+      { "id": "helsetjenester", "name": "Helsetjenester (folketrygden)", "parent": "Folketrygden", "y2027": 48.8, "y2026": 47.9, "emoji": "💊" },
+      { "id": "foreldrepenger", "name": "Foreldrepenger mv.", "parent": "Folketrygden", "y2027": 36.1, "y2026": 31.4, "emoji": "🍼" },
+      { "id": "sosiale", "name": "Øvrige sosiale formål", "parent": "Folketrygden", "y2027": 21.4, "y2026": 22.3, "emoji": "🤝" },
+      { "id": "arbeidsliv", "name": "Arbeidsliv (folketrygden)", "parent": "Folketrygden", "y2027": 18.9, "y2026": 18.1, "emoji": "🧰" },
+      { "id": "kommuner", "name": "Rammetilskudd til kommuner og fylkeskommuner", "y2027": 277.6, "y2026": 259.0, "emoji": "🏘️" },
+      { "id": "sykehus", "name": "Regionale helseforetak (sykehus)", "y2027": 250.4, "y2026": 237.1, "emoji": "🏥" },
+      { "id": "forsvar", "name": "Forsvar", "y2027": 191.7, "y2026": 179.8, "emoji": "🛡️" },
+      { "id": "samferdsel", "name": "Samferdsel", "y2027": 99.9, "y2026": 98.1, "emoji": "🚆" },
+      { "id": "utdanning", "name": "Høyere utdanning, forskning og fagskoler", "y2027": 68.6, "y2026": 65.0, "emoji": "🎓" },
+      { "id": "bistand", "name": "Bistand", "y2027": 53.4, "y2026": 54.2, "emoji": "🌍" },
+      { "id": "politi", "name": "Politi og påtalemyndighet", "y2027": 33.6, "y2026": 31.9, "emoji": "🚓" },
+      { "id": "jordbruk", "name": "Jordbruksavtalen", "y2027": 33.4, "y2026": 30.1, "emoji": "🐄" },
+      { "id": "barnetrygd", "name": "Barnetrygd og kontantstøtte", "y2027": 30.8, "y2026": 30.4, "emoji": "🧸" },
+      { "id": "renter", "name": "Renter på statsgjeld", "y2027": 24.4, "y2026": 20.1, "emoji": "💸" },
+      { "id": "andre", "name": "Andre utgifter (alt det andre)", "y2027": 429.0, "y2026": 414.7, "emoji": "🧺" }
+    ],
+    "total2027": 2286.8,
+    "total2026": 2164.5
+  },
+  "oilCorrected2026": { "value": 452.2, "source": "iu2026", "label": "Oljekorrigert underskudd i forslaget for 2026" }
+}
