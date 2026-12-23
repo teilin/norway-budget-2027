@@ -15,6 +15,7 @@ export function Src({ ids }: { ids: string | string[] }) {
         }
         return (
           <a key={id} className="src" href={`#kilde-${id}`} title={`${s.publisher}: ${s.title}`}>
+            <span className="sr-only">Kilde </span>
             {keys.indexOf(id) + 1}
           </a>
         )

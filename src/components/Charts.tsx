@@ -19,7 +19,7 @@ export function BarCompare({ groups, color, unit = 'mrd.' }: { groups: Group[]; 
               <div className="bar-fill" style={{ width: `${(g.y2027 / max) * 100}%`, background: color }} />
             </div>
             <div className="bar-value">
-              <b>{num(g.y2027, 1)}</b> {unit}
+              <span className="bar-num">{num(g.y2027, 1)}</span> {unit}
               <span className={`bar-change ${change >= 0 ? 'up' : 'down'}`}>
                 {change >= 0 ? '▲' : '▼'} {num(Math.abs(change), 1)} %
               </span>

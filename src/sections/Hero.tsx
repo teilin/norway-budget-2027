@@ -10,15 +10,16 @@ export function Hero() {
   return (
     <header className="hero">
       <div className="hero-vault" aria-hidden>
-        {Array.from({ length: 40 }, (_, i) => (
-          <span key={i} className="falling-coin" style={{ left: `${(i * 37) % 100}%`, animationDelay: `${(i % 10) * 0.7}s` }}>🪙</span>
+        {Array.from({ length: 14 }, (_, i) => (
+          <span key={i} className="falling-coin" style={{ left: `${(i * 37) % 100}%`, animationDelay: `${(i % 7) * 1}s` }}>🪙</span>
         ))}
       </div>
       <div className="hero-inner">
         <div className="hero-text">
           <div className="hero-issue">Nr. 2027 · Fakta med kilde · Satire uten</div>
           <h1>
-            Onkel Støres<br />store <span className="gold">budsjettbok</span>
+            <span className="h1-kicker">Statsbudsjettet 2027 forklart:</span>{' '}
+            Onkel Støres <br />store <span className="gold">budsjettbok</span>
           </h1>
           <p className="hero-sub">
             Statsbudsjettet for 2027 som tegneserie, fordi 2 322 milliarder kroner er vanskelig å se for seg. Hvor

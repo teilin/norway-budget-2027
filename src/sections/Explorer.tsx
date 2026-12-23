@@ -93,7 +93,7 @@ export function Explorer() {
             {filtered.slice(0, limit).map((i) => (
               <tr key={`${i.kap}-${i.post}`}>
                 <td className="mono">{i.kap}.{String(i.post).padStart(2, '0')}</td>
-                <td><b>{i.kapNavn}</b><br /><span className="muted">{i.postNavn}</span></td>
+                <td><span className="item-name">{i.kapNavn}</span><br /><span className="muted">{i.postNavn}</span></td>
                 <td className="muted">{i.dep}</td>
                 <td className="r">{kr(i.nok)}</td>
               </tr>
