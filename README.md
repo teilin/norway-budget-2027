@@ -37,10 +37,13 @@ boxes with a source.
 ## Hosting (GitHub Pages)
 
 The site is deployed by `.github/workflows/deploy.yml` on every push to `main`, and is served at
-https://norway-2027.devgeek.io (`public/CNAME`).
+https://norway-2027.devgeek.io (also https://teilin.github.io/norway-budget-2027/).
 
 One-time setup:
 
 1. GitHub repo → Settings → Pages → Build and deployment → Source: **GitHub Actions**.
-2. DNS for `devgeek.io`: add a `CNAME` record `norway-2027` → `teilin.github.io`.
-3. Once the certificate is ready, tick **Enforce HTTPS** under Settings → Pages.
+2. Settings → Pages → **Custom domain**: `norway-2027.devgeek.io`. With an Actions deploy, GitHub ignores
+   `public/CNAME`, so the domain must be set here. The file is kept only as documentation.
+3. DNS for `devgeek.io` (Cloudflare): `CNAME` record `norway-2027` → `teilin.github.io`, set to
+   **DNS only** (grey cloud) so GitHub can verify the domain and issue the HTTPS certificate.
+4. Once the certificate is ready, tick **Enforce HTTPS** under Settings → Pages.
