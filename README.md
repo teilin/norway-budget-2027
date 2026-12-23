@@ -1,4 +1,4 @@
-# Onkel Oljes store budsjettbok 2027
+# Onkel Støres store budsjettbok 2027
 
 A cartoon-style static site (Vite + React + TypeScript) that explains Norway's state budget for 2027:
 income, spending, the oil fund, the December budget agreement, and whether it deserves the motto
@@ -30,4 +30,6 @@ generated JSON (needs `uv`).
 Every fact in the JSON carries a `source` id from `sources.json`. Numbers we calculated ourselves are
 shown with a 🧮 and display their formula when clicked.
 
-"Onkel Olje" is an original cartoon troll, not based on any existing character.
+"Onkel Støre" is a satirical caricature of prime minister Jonas Gahr Støre (original drawing). Everything in his
+speech bubbles is invented satire and is tagged "SATIRE" on the page. Real quotes appear only in quote
+boxes with a source.

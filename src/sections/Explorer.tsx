@@ -46,7 +46,7 @@ export function Explorer() {
   }, [lineitems, q, type])
 
   return (
-    <Panel id="poster" kicker="Kapittel 7" title="Onkel Oljes lupe: Alle de rare postene" tone="paper">
+    <Panel id="poster" kicker="Kapittel 7" title="Onkel Støres lupe: Alle de rare postene" tone="paper">
       <p className="lead">
         Gul bok inneholder alle {num(lineitems.count)} poster i budsjettforslaget <Src ids={lineitems.source} />.
         Her er noen godbiter. Vi har målt dem i <b>«oljesekunder»</b>: hvor lenge oljefondet må betale for å dekke posten,

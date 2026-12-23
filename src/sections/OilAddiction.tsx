@@ -1,6 +1,6 @@
 import { useData } from '../data'
 import { Panel, Bubble, Caption } from '../components/Comic'
-import { OnkelOlje } from '../components/OnkelOlje'
+import { Mascot } from '../components/Mascot'
 import { LineChart } from '../components/Charts'
 import { Src } from '../components/Src'
 import { num } from '../format'
@@ -33,10 +33,10 @@ export function OilAddiction() {
           </p>
         </div>
         <aside className="side-comic">
-          <OnkelOlje mood="worried" size={140} />
+          <Mascot mood="smug" size={140} />
           <Bubble side="left">
-            I {first.year} betalte fondet {num(first.value, 1)} % av utgiftene. I {last.year} er det {num(last.value, 1)} %.
-            Det er mer enn hver fjerde krone! <Src ids={['nbfig', 'nb2027']} />
+            I {first.year} betalte fondet {num(first.value, 1)} % av utgiftene. I {last.year} er det {num(last.value, 1)} %
+            <Src ids={['nbfig', 'nb2027']} />. Avhengig? Neida. Jeg kan slutte når jeg vil.
           </Bubble>
         </aside>
       </div>

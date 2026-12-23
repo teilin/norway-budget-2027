@@ -1,6 +1,6 @@
 import { useData } from '../data'
 import { Panel, Bubble, Caption } from '../components/Comic'
-import { OnkelOlje } from '../components/OnkelOlje'
+import { Mascot } from '../components/Mascot'
 import { LineChart } from '../components/Charts'
 import { Src } from '../components/Src'
 import { num } from '../format'
@@ -58,10 +58,11 @@ export function Future() {
           </p>
         </div>
         <aside className="side-comic">
-          <OnkelOlje mood="worried" size={140} />
+          <Mascot mood="worried" size={140} />
           <Bubble side="left">
-            Det står svart på hvitt: Fra slutten av 2020-tallet kan man «ikke lenger … ta utgangspunkt i årlige
-            økninger i finanspolitisk handlingsrom» <Src ids="nb2027" />. Gratis-epoken er over!
+            Mitt eget departement skriver at man fra slutten av 2020-tallet «ikke lenger kan ta utgangspunkt i årlige
+            økninger i finanspolitisk handlingsrom» <Src ids="nb2027" />. Heldigvis er det lenge til 2029. Er det
+            ikke?
           </Bubble>
         </aside>
       </div>

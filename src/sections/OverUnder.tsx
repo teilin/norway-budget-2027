@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useData } from '../data'
 import { Panel, Bubble, Caption } from '../components/Comic'
-import { OnkelOlje } from '../components/OnkelOlje'
+import { Mascot } from '../components/Mascot'
 import { Src } from '../components/Src'
 import { Calc } from '../components/Calc'
 import { num, SECONDS_PER_YEAR } from '../format'
@@ -44,21 +44,21 @@ export function OverUnder() {
       </div>
 
       <div className="result-row">
-        <OnkelOlje mood={withOil ? 'smug' : 'worried'} size={130} />
+        <Mascot mood={withOil ? 'smug' : 'worried'} size={130} />
         <Bubble side="left">
           {withOil ? (
             <>
-              Ser du! Overskudd på{' '}
+              Overskudd på{' '}
               <Calc formula={`${num(h.totalIncome.value)} − ${num(h.totalSpending.value)} mrd. kr`} sources={['iu2027']}>
                 {num(diff)} mrd.
               </Calc>{' '}
-              Men det er fordi <b>{num(h.petroleumIncome.value)} mrd.</b> kommer fra petroleum <Src ids="iu2027" />.
-              Det er ikke penger vi tjener på fastlandet.
+              Trygt og godt! At <b>{num(h.petroleumIncome.value)} mrd.</b> av det kommer fra olje og gass
+              <Src ids="iu2027" /> er en detalj vi ikke trenger å dvele ved.
             </>
           ) : (
             <>
-              Uten olje mangler det <b>{num(-diff, 1)} mrd.</b> Det er det oljekorrigerte underskuddet
-              <Src ids="iu2027" />, og akkurat så mye overføres fra oljefondet. Æsj!
+              Uten olje mangler det <b>{num(-diff, 1)} mrd.</b> <Src ids="iu2027" />. Men hvem regner uten olje? Det
+              er jo ikke som om den tar slutt. Hullet tettes fra oljefondet, krone for krone.
             </>
           )}
         </Bubble>

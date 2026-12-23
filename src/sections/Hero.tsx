@@ -1,5 +1,5 @@
 import { useData } from '../data'
-import { OnkelOlje } from '../components/OnkelOlje'
+import { Mascot } from '../components/Mascot'
 import { Bubble, Pow } from '../components/Comic'
 import { Src } from '../components/Src'
 import { num } from '../format'
@@ -16,13 +16,14 @@ export function Hero() {
       </div>
       <div className="hero-inner">
         <div className="hero-text">
-          <div className="hero-issue">Nr. 2027 · Kun fakta · Pris: 608,4 mrd. kr</div>
+          <div className="hero-issue">Nr. 2027 · Fakta med kilde · Satire uten</div>
           <h1>
-            Onkel Oljes<br />store <span className="gold">budsjettbok</span>
+            Onkel Støres<br />store <span className="gold">budsjettbok</span>
           </h1>
           <p className="hero-sub">
-            Statsbudsjettet for 2027 som tegneserie. Hvor mye bruker Norge, hvor kommer pengene fra, og er dette
-            virkelig <em>«trygg økonomisk styring»</em>? Hvert tall har en kilde. Klikk på de små numrene.
+            Statsbudsjettet for 2027 som tegneserie, fordi 2 322 milliarder kroner er vanskelig å se for seg. Hvor
+            mye bruker Norge, hvor kommer pengene fra, og er dette virkelig <em>«trygg økonomisk styring»</em>? Hvert
+            tall har en kilde. Klikk på de små numrene. Sarkasmen har ingen kilde. Den er vår egen.
           </p>
           <div className="hero-stats">
             <div className="stat">
@@ -44,12 +45,12 @@ export function Hero() {
         </div>
         <div className="hero-mascot">
           <Bubble side="left" shout>
-            {num(h.structuralDeficit.value, 1)} MILLIARDER?! <br />Fra MITT fond?!
+            {num(h.structuralDeficit.value, 1)} milliarder? <br />Slapp av, det er bare 2,7 prosent!
           </Bubble>
-          <OnkelOlje mood="shocked" size={240} />
+          <Mascot mood="smug" size={240} />
           <div className="mascot-name">
-            <Pow>Onkel Olje</Pow>
-            <small>vokter av oljefondet (tegneseriefigur, ikke en ekte person)</small>
+            <Pow>Onkel Støre</Pow>
+            <small>Satirisk tegneseriefigur. Alt i snakkeboblene er oppdiktet satire, ikke ekte sitater. Ekte sitater står i sitatbokser med kilde.</small>
           </div>
         </div>
       </div>

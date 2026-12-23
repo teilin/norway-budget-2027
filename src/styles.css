@@ -134,6 +134,11 @@ main { max-width: 1150px; margin: 0 auto; padding: 2rem 1rem 3rem; }
 }
 .bubble-left::after { left: 30px; transform: skewX(25deg); }
 .bubble-right::after { right: 30px; transform: skewX(-25deg) scaleX(-1); }
+.satire-tag {
+  position: absolute; top: -12px; right: 14px; background: var(--red); color: #fff;
+  font-family: var(--body); font-weight: 700; font-size: 0.62rem; letter-spacing: 1px; text-transform: uppercase;
+  padding: 1px 6px; border: 2px solid var(--ink); transform: rotate(3deg); line-height: 1.4;
+}
 .side-comic .bubble::after, .result-row .bubble::after { display: none; }
 .bubble.shout {
   font-family: var(--head); font-size: 1.6rem; font-weight: 400; text-align: center; line-height: 1.1;

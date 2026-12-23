@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { useData } from '../data'
 import { Panel, Bubble } from '../components/Comic'
-import { OnkelOlje } from '../components/OnkelOlje'
+import { Mascot } from '../components/Mascot'
 import { BarCompare } from '../components/Charts'
 import { Src } from '../components/Src'
 import { Calc } from '../components/Calc'
@@ -40,12 +40,12 @@ export function Income() {
           <Note />
         </div>
         <aside className="side-comic">
-          <OnkelOlje mood="thinking" size={140} />
+          <Mascot mood="thinking" size={140} />
           <Bubble side="left">
-            Skatt på inntekt og formue <b>faller</b> fra {num(tax.y2026, 1)} til {num(tax.y2027, 1)} mrd. i forslagene
-            <Src ids={['iu2026', 'iu2027']} />. Regjeringen foreslår å kutte inntektsskatten med{' '}
-            {num(overview.headline.incomeTaxCut.value, 1)} mrd. <Src ids="pm" />. De kaller det «den største lettelsen i
-            inntektsskatten på 20 år» <Src ids="pm" />.
+            Vi kutter inntektsskatten med {num(overview.headline.incomeTaxCut.value, 1)} mrd. <Src ids="pm" />. «Den største
+            lettelsen i inntektsskatten på 20 år» <Src ids="pm" />! Skatt på inntekt og formue <b>faller</b> fra{' '}
+            {num(tax.y2026, 1)} til {num(tax.y2027, 1)} mrd. i forslagene <Src ids={['iu2026', 'iu2027']} />. Mellomlegget?
+            Det finnes et fond til sånt.
           </Bubble>
         </aside>
       </div>

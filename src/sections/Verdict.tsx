@@ -1,6 +1,6 @@
 import { useData } from '../data'
 import { Panel, Bubble } from '../components/Comic'
-import { OnkelOlje } from '../components/OnkelOlje'
+import { Mascot } from '../components/Mascot'
 import { Src } from '../components/Src'
 import type { Rating } from '../types'
 
@@ -55,13 +55,13 @@ export function Verdict() {
       <div className="opinion">
         <div className="opinion-label">💬 {verdict.opinion.label}</div>
         <div className="opinion-body">
-          <OnkelOlje mood="thinking" size={150} />
+          <Mascot mood="thinking" size={150} />
           <div>
             <h3 className="opinion-headline">{verdict.opinion.headline}</h3>
             {verdict.opinion.paragraphs.map((p) => <p key={p}>{p}</p>)}
           </div>
         </div>
-        <Bubble side="right">Onkel Olje sier: Rolig nå. Regelen er fulgt, men buffer, det har vi ikke!</Bubble>
+        <Bubble side="right">Trygt, trygt, trygt. Hvis vi sier det mange nok ganger, blir det kanskje en buffer av det.</Bubble>
       </div>
     </Panel>
   )

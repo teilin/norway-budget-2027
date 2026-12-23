@@ -1,6 +1,6 @@
 import { useData } from '../data'
 import { Panel, Bubble, Pow } from '../components/Comic'
-import { OnkelOlje } from '../components/OnkelOlje'
+import { Mascot } from '../components/Mascot'
 import { Src } from '../components/Src'
 import { Calc } from '../components/Calc'
 import { num } from '../format'
@@ -37,7 +37,7 @@ export function Agreement() {
       </div>
 
       <div className="result-row">
-        <OnkelOlje mood="shocked" size={130} />
+        <Mascot mood="smug" size={130} />
         <Bubble side="left">
           Regjeringen foreslo {num(h.structuralDeficit.value, 1)} mrd. Pluss {num(t.oilSpendingChange.value / 1000, 1)} mrd. fra
           forliket blir omtrent{' '}
@@ -47,7 +47,7 @@ export function Agreement() {
           >
             {num(after, 1)} mrd.
           </Calc>{' '}
-          Statsministeren sier fortsatt «2,7 prosent» <Src ids="nrk18" />.
+          Og det er fortsatt «2,7 prosent» <Src ids="nrk18" />. Avrunding er en fantastisk oppfinnelse.
         </Bubble>
       </div>
 

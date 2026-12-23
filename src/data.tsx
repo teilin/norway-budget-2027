@@ -22,7 +22,7 @@ export function DataProvider({ children }: { children: ReactNode }) {
       .catch((e) => setError(String(e)))
   }, [])
   if (error) return <div className="loading">Klarte ikke å laste data: {error}</div>
-  if (!data) return <div className="loading">Onkel Olje teller mynter … 🪙</div>
+  if (!data) return <div className="loading">Onkel Støre teller oljekroner … 🪙</div>
   return <Ctx.Provider value={data}>{children}</Ctx.Provider>
 }
 

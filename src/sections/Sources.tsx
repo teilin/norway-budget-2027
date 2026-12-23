@@ -29,7 +29,7 @@ export function Sources() {
         <li>Tall merket med 🧮 har vi regnet ut selv fra tall med kilde. Klikk på dem for å se regnestykket.</li>
         <li>Historikk og framskrivinger er hentet direkte fra Finansdepartementets Excel-filer med <code>scripts/extract.py</code> (<code>make data</code>), uten manuell avskrift.</li>
         <li>Sitater er ordrett fra kilden. Vurderingene i «Finalen» er tydelig merket som mening.</li>
-        <li>Onkel Olje er en oppdiktet tegneseriefigur. Det han sier i snakkebobler er spøk, men tallene han nevner har kilde.</li>
+        <li>«Onkel Støre» er en satirisk karikatur av statsminister Jonas Gahr Støre, tegnet for denne siden. Alt han sier i snakkebobler (merket «satire») er oppdiktet og er <b>ikke</b> sitater. Tallene i boblene har likevel kilde. Ekte sitater står bare i sitatbokser med kildehenvisning.</li>
       </ul>
       <p className="small-note">
         Rådata:{' '}

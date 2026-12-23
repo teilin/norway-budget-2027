@@ -13,7 +13,12 @@ export function Panel({ id, title, kicker, children, tone = 'paper' }: {
 }
 
 export function Bubble({ children, side = 'left', shout = false }: { children: ReactNode; side?: 'left' | 'right'; shout?: boolean }) {
-  return <div className={`bubble bubble-${side} ${shout ? 'shout' : ''}`}>{children}</div>
+  return (
+    <div className={`bubble bubble-${side} ${shout ? 'shout' : ''}`}>
+      <span className="satire-tag" title="Oppdiktet satire, ikke et ekte sitat">Satire</span>
+      {children}
+    </div>
+  )
 }
 
 export function Caption({ children }: { children: ReactNode }) {
