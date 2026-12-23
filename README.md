@@ -33,3 +33,14 @@ shown with a 🧮 and display their formula when clicked.
 "Onkel Støre" is a satirical caricature of prime minister Jonas Gahr Støre (original drawing). Everything in his
 speech bubbles is invented satire and is tagged "SATIRE" on the page. Real quotes appear only in quote
 boxes with a source.
+
+## Hosting (GitHub Pages)
+
+The site is deployed by `.github/workflows/deploy.yml` on every push to `main`, and is served at
+https://norway-2027.devgeek.io (`public/CNAME`).
+
+One-time setup:
+
+1. GitHub repo → Settings → Pages → Build and deployment → Source: **GitHub Actions**.
+2. DNS for `devgeek.io`: add a `CNAME` record `norway-2027` → `teilin.github.io`.
+3. Once the certificate is ready, tick **Enforce HTTPS** under Settings → Pages.
